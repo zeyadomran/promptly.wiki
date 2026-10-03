@@ -1,6 +1,6 @@
 # Capturing Text
 
-1. Select harmless text in an application that exposes its selection through Windows UI Automation.
+1. Select the text you want to save in a supported application.
 2. Keep that application in the foreground and use your configured **Save selection** shortcut.
 3. Look for the saved or duplicate confirmation, then open Promptly to find the snippet.
 
