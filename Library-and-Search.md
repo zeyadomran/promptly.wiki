@@ -5,8 +5,6 @@ quick search and copy. Regular adds a full-text preview, tags, metadata, and edi
 **Settings → General → Default size** chooses the view used next time Promptly starts;
 it does not resize the current window.
 
-![Promptly's Regular library](https://raw.githubusercontent.com/wiki/zeyadomran/promptly/images/library.png)
-
 ## Find a snippet
 
 - Type in **Search** or press **Ctrl+F**. Search matches the full saved text even when a row
@@ -14,7 +12,8 @@ it does not resize the current window.
 - Select tag filters, or use query filters such as `tag:review` and `from:terminal`.
   Quote names with spaces, for example `tag:"code review"`. Multiple terms and filters are
   combined, so results must match them all.
-- Open **Sort snippets** to choose Newest first, Oldest first, Most copied, or Recently copied.
+- Open the sort button showing the current order (initially **Newest first**). Under **Sort by**,
+  choose **Newest first**, **Oldest first**, **Most copied**, or **Recently copied**.
 - Clear the query and tag filters to return to the whole library.
 
 ## Copy and edit
@@ -29,9 +28,10 @@ discards the draft. If you move away with unsaved edits, respond to the draft ch
 continuing. The **More snippet actions** menu offers **Copy as Markdown**, **Duplicate**,
 and **Delete snippet**. Deleting a snippet offers temporary **Undo** feedback.
 
-**Open source application** is available only while Promptly can still verify the captured
-source. It may become unavailable after that source or helper closes; it does not promise
-to reopen a document or restore the original selection.
+The Regular preview shows the source app when available and the capture time. The count above
+the list shows the total snippets or the filtered result count; the footer offers keyboard hints
+and pin status. Row previews are shortened to fit; search, the full preview, and Copy still use
+the complete text.
 
 See [Tags](https://github.com/zeyadomran/promptly/wiki/Tags) and
 [Keyboard Shortcuts](https://github.com/zeyadomran/promptly/wiki/Keyboard-Shortcuts).

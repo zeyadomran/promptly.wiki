@@ -16,7 +16,7 @@ remain manual qualification work.
 
 ## A shortcut is unavailable or does not arrive
 
-Alt+Space can conflict with Windows' window menu. Use **Try Ctrl+Alt+Space** or record another
+Alt+Space can conflict with Windows' window menu. Use **Use Ctrl+Alt+Space** or record another
 accepted binding. **Retry unavailable shortcuts** retries registration; it does not promise repair
 of a failed modifier listener or delivery in every application. Restart Promptly if the listener
 requires recovery. In text fields and dialogs, native typing and focused controls keep their keys.
@@ -37,13 +37,19 @@ data instead of uploading the database.
 
 ## Installation and updates
 
-There is no published release yet. Installer builds are unsigned development artifacts;
-installer construction alone does not qualify the full native product. Windows 10 runtime
-compatibility and signing/SmartScreen behavior remain unqualified. **Check for updates** is
-disabled because an updater is not configured. See the
+Use the [latest published Windows x64 installer](https://github.com/zeyadomran/promptly/releases/latest/download/Promptly-x64-Setup.exe),
+or find notes and other versions on [Releases](https://github.com/zeyadomran/promptly/releases).
+Installer construction or signing does not qualify every native capture source.
+Windows 10 runtime compatibility and SmartScreen behavior remain manually unqualified.
+Updates are available in the installed Windows app. If a check or download fails,
+check your connection and choose **Retry** from **Settings → About**.
+Development and unpackaged builds show updates as unavailable. See the
 [release guide](https://github.com/zeyadomran/promptly/blob/main/RELEASING.md).
 
 Report ordinary bugs through [CONTRIBUTORS.md](https://github.com/zeyadomran/promptly/blob/main/CONTRIBUTORS.md).
 Report suspected vulnerabilities privately through [SECURITY.md](https://github.com/zeyadomran/promptly/blob/main/SECURITY.md).
 Include the app/Windows/source-app versions, steps, expected outcome, and visible status.
 Do not include private snippets, exports, profile data, credentials, or raw native replies.
+
+See the [Privacy Policy](https://github.com/zeyadomran/promptly/blob/main/PRIVACY.md) for local data
+and what you choose to share in reports.

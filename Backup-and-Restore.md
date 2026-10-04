@@ -2,8 +2,6 @@
 
 Open **Settings → Storage** for export and import. Library data is stored locally in SQLite.
 
-![Storage settings](https://raw.githubusercontent.com/wiki/zeyadomran/promptly/images/storage.png)
-
 ## Export a backup
 
 1. Under **Export**, choose **JSON**.

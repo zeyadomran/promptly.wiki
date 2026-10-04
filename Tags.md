@@ -3,8 +3,6 @@
 Tags organize snippets without changing their text. Library tag chips filter results;
 the snippet's tag picker changes its membership.
 
-![The snippet tag picker](https://raw.githubusercontent.com/wiki/zeyadomran/promptly/images/tag-picker.png)
-
 ## Assign tags
 
 1. Select a snippet, then use **Add tag** in Regular view or the configured tag shortcut
@@ -16,22 +14,22 @@ Library tag controls also let you find filters, clear filters with **All**, or s
 snippets. Creating a tag from a library filter control creates a catalog tag; use the snippet
 picker to assign it to a snippet.
 
-Both library views show colored indicators for every tag assigned to a snippet. When tag
-chips do not fit in the available space, use the overflow control to open the remaining tags
-in a popover.
+Each library row shows up to five tag-color segments. A snippet with more than five tags shows
+four tag colors plus a neutral segment. Tag names that do not fit appear as a `+n` count;
+this label does not open a menu, and clicking the row copies the snippet. Select the snippet
+and use the configured tag shortcut (**Ctrl+T** by default) to see or edit all assigned tags.
 
 ## Manage the catalog
 
 Open **Settings → Tags**. Choose **New tag** to create a name and color, or use a tag's
-Edit, Merge, and Delete controls.
+Edit and Delete controls.
 
-![Tag management in Settings](https://raw.githubusercontent.com/wiki/zeyadomran/promptly/images/tags.png)
+Names are trimmed and saved in lowercase. To recolor a tag, choose its **Edit** control and
+select a preset swatch, or click the chip showing its hex color to open the custom-color popover.
+Enter **Custom hex color** as `#` followed by six hexadecimal digits, then choose **Apply color**
+or press **Enter**. **Escape** closes the popover without applying its draft. Finally choose
+**Save tag** to save the tag; applying a color only changes the open tag editor's draft.
+An existing name cannot be reused for a separate tag; choose a different name.
 
-Names are trimmed and saved in lowercase. To recolor a tag, choose its **Edit** control,
-select a preset swatch, click **Color picker** to use the native color chooser, or enter
-**Hex color** as `#` followed by six hexadecimal digits. Choose **Save tag** to apply.
-An existing name cannot be reused for a separate tag; use **Merge** when combining tags.
-
-Merging moves the source tag's snippet memberships to the target and removes the source tag.
 Deleting a tag removes that tag from every snippet and keeps the snippets and their text.
 Tag deletion cannot be undone; review the confirmation before applying it.
