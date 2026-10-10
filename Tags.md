@@ -1,7 +1,8 @@
 # Tags
 
-Tags organize snippets without changing their text. Library tag chips filter results;
-the snippet's tag picker changes its membership.
+Tags organize snippets and queued prompts without changing their text. Library tag chips
+filter results; the snippet's tag picker changes its membership. A composer also lets you
+assign tags before saving to either destination.
 
 ## Assign tags
 
@@ -31,5 +32,5 @@ or press **Enter**. **Escape** closes the popover without applying its draft. Fi
 **Save tag** to save the tag; applying a color only changes the open tag editor's draft.
 An existing name cannot be reused for a separate tag; choose a different name.
 
-Deleting a tag removes that tag from every snippet and keeps the snippets and their text.
+Deleting a tag removes it from snippets and queued prompts while keeping their content.
 Tag deletion cannot be undone; review the confirmation before applying it.

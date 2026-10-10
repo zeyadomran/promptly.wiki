@@ -9,8 +9,15 @@ Open **Settings → Shortcuts** to view or change the current bindings.
 | Capture selection (global)             | Double-tap Shift                           |
 | Show or hide Promptly (global)         | Alt+Space                                  |
 | Toggle always on top (global)          | Unassigned                                 |
+| Quick compose (global)                 | Alt+Shift+N                                |
+| New in the current workspace           | Ctrl+N                                     |
+| Show Library / Queue                   | Ctrl+1 / Ctrl+2                            |
 | Next / previous snippet                | Down / Up                                  |
 | Copy selected snippet                  | Enter                                      |
+| Copy selected text and return          | Ctrl+Enter                                 |
+| Mark done / reopen a queued prompt     | Ctrl+D                                     |
+| Move queued prompt or bundle item      | Alt+Up / Alt+Down                          |
+| Bundle (Select for bundle)             | Ctrl+B                                     |
 | Delete selected snippet outside search | Delete or Backspace                        |
 | Focus search                           | Ctrl+F                                     |
 | Open selected snippet's tags           | Ctrl+T                                     |
@@ -22,6 +29,19 @@ Open **Settings → Shortcuts** to view or change the current bindings.
 In-app commands run when their command owns keyboard focus. Typing, text selection, clipboard
 keys, control navigation, and IME composition retain their native behavior. **Tab** moves focus.
 Escape in an overlay or editor is handled there before library dismissal.
+
+In the composer, **Ctrl+Enter** saves, **Ctrl+Shift+Enter** saves and returns when available,
+and **Ctrl+Shift+V** runs Paste attachment. In variable-value or bundle review, **Ctrl+Enter**
+copies and **Ctrl+Shift+Enter** copies and returns when available. These contextual commands
+do not turn ordinary Save into a clipboard action. Text fields keep their native editing and
+clipboard keys. See [Attachments and Drawing](https://github.com/zeyadomran/promptly/wiki/Attachments-and-Drawing)
+for canvas shortcuts.
+
+Global quick compose adds to Queue by default; **Settings → General → Quick compose adds to**
+can choose Library. The global binding and new in-app commands can be disabled. Existing
+custom bindings survive upgrades; a missing conflicting new default stays unassigned.
+Copy and return never pastes. Availability requires a previously foreground app and remains
+advisory until activation succeeds.
 
 ## Change a binding
 

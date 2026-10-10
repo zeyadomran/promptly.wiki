@@ -5,7 +5,7 @@ Windows 10 compatibility remains manually unqualified. macOS, Linux, x86, and AR
 
 ## Install
 
-1. [Download the latest published Windows x64 installer](https://github.com/zeyadomran/promptly/releases/latest/download/Promptly-x64-Setup.exe).
+1. [Download the latest published Windows x64 installer](https://github.com/zeyadomran/promptly/releases).
 2. Run `Promptly-x64-Setup.exe` and open Promptly from the Windows Start menu.
 3. Follow the first-launch walkthrough below.
 
@@ -38,6 +38,16 @@ explains changing it. You can also choose **Open Promptly** from the tray menu.
 
 Use Compact for quick search and copy, or Regular for a full-text preview and editing controls.
 See [Library and Search](https://github.com/zeyadomran/promptly/wiki/Library-and-Search).
+
+You can create text without capturing it. Choose **Library** or **Queue** in the workspace bar,
+then **New** or **Ctrl+N**. Type text or attach a file, choose the destination under **Add to**,
+then **Save**. **Alt+Shift+N** is the default global quick-compose shortcut; change its destination
+under **Settings → General → Quick compose adds to**. Existing shortcut conflicts can leave new
+defaults unassigned. See [Compose and Queue](https://github.com/zeyadomran/promptly/wiki/Compose-and-Queue).
+
+Ordinary Copy leaves Promptly open. **Copy and return** copies before attempting to activate the
+previous app; paste yourself. Templates can prompt for values before copying. Files and drawings
+have separate image-copy/export controls; text Copy omits them.
 
 The title bar has controls for **Always on top**, **Wiki**, **Settings**, and the Compact/Regular
 view switcher. Settings and Wiki open in the main window; the top-left **Back to library** control
